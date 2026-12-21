@@ -1,0 +1,29 @@
+name,category,description,description_en
+L.Traffic.DL.PRB.AvgUtil,traffic,下行PRB平均利用率，反映下行话务量与拥塞,Downlink PRB average utilization - DL traffic load and congestion
+L.Traffic.UL.PRB.AvgUtil,traffic,上行PRB平均利用率，反映上行话务量,Uplink PRB average utilization - UL traffic load
+L.Traffic.DL.PRB.AvgOccupy,traffic,下行PRB平均占用率,Downlink PRB average occupancy
+L.PRB.DL.Congest.Rate,traffic,下行PRB拥塞率,Downlink PRB congestion rate
+L.Erlang.DL.Avg,traffic,下行话务量（爱尔兰）,Downlink traffic volume in Erlang
+L.Erlang.UL.Avg,traffic,上行话务量（爱尔兰）,Uplink traffic volume in Erlang
+L.RRC.ConnReq.Att,access,RRC连接请求次数,RRC connection request attempts
+L.RRC.ConnSetup.Succ.Rate,access,RRC连接建立成功率,RRC connection setup success rate
+L.E-RAB.SetupSucc.Rate,access,E-RAB建立成功率,E-RAB setup success rate
+L.Paging.Cnt,access,寻呼次数,Paging count
+L.CallDrop.Rate,stability,掉话率,Call drop rate
+L.E-RAB.AbnormRel.Rate,stability,E-RAB异常释放率,E-RAB abnormal release rate
+L.HO.IntraEnb.Succ.Rate,mobility,站内切换成功率,Intra-eNodeB handover success rate
+L.HO.InterEnb.Succ.Rate,mobility,站间切换成功率,Inter-eNodeB handover success rate
+L.TA.Update.Cnt,mobility,跟踪区更新次数,Tracking area update count
+L.CellAvail.Rate,availability,小区可用率,Cell availability rate
+L.Board.CPU.Usage,hardware,单板CPU利用率,Board CPU usage
+L.Board.Memory.Usage,hardware,单板内存利用率,Board memory usage
+L.Clock.Sync.Status,hardware,时钟同步状态,Clock synchronization status
+L.Thp.DL.User.Avg,throughput,下行用户平均吞吐率,Downlink average user throughput
+L.Thp.UL.User.Avg,throughput,上行用户平均吞吐率,Uplink average user throughput
+L.Latency.DL.Avg,throughput,下行平均时延,Downlink average latency
+L.UE.ConnMax,load,最大在线用户数,Maximum connected UEs
+L.UE.ConnAvg,load,平均在线用户数,Average connected UEs
+L.TxPower.Avg,rf,平均发射功率,Average TX power
+L.RSSI.Avg,rf,平均接收信号强度,Average RSSI
+L.Vswr.Abnorm.Cnt,rf,驻波比异常次数,VSWR abnormal count
+L.Alarm.Active.Cnt,alarm,当前活动告警数,Active alarm count
